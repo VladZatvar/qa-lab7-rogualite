@@ -1,0 +1,1 @@
+rootProject.name = "qa-lab7-rogualite"
